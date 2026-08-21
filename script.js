@@ -1,13 +1,12 @@
 let student = {
-	name: "Aman"
+	name: "Aman",
+    age: 12
 }
 
 function getKeys(object) {
-	let ans = []
 	for(let item in object){
-		ans.push(object[item])
+		console.log(object[item])
 	}
-	return ans
 }
 
-console.log(getKeys(student))
+getKeys(student)

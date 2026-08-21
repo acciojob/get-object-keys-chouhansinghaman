@@ -4,7 +4,7 @@ let student = {
 }
 
 function getKeys(object) {
-	return Object.keys()
+	return Object.keys(obj)
 }
 
 console.log(getKeys(student))

@@ -3,9 +3,11 @@ let student = {
 }
 
 function getKeys(object) {
+	let ans = []
 	for(let item in object){
-		return object[item]
+		ans.push(object[item])
 	}
+	return ans
 }
 
 console.log(getKeys(student))
